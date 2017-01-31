@@ -58,6 +58,110 @@ Response payload:
 }
 ```
 
+### Search by email![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/accounts/search/searchByEmail?email={email}`
+
+`GET`
+
+Response payload:
+```
+{
+  "_embedded": {
+    "accounts": [
+      {
+        "id": 1190,
+        "username": "test",
+        "email": "test.mailbox@gmail.com",
+        "credentials": {},
+        "createdTime": "2017-01-31T16:58:05.973",
+        "isConfirmed": false,
+        "isTemp": false,
+        "_links": {
+          "self": {
+            "href": "http://localhost:8080/api/accounts/1190"
+          },
+          "account": {
+            "href": "http://localhost:8080/api/accounts/1190"
+          },
+          "projects": {
+            "href": "http://localhost:8080/api/accounts/1190/projects"
+          },
+          "projectOwned": {
+            "href": "http://localhost:8080/api/accounts/1190/projectOwned"
+          },
+          "projectInvitations": {
+            "href": "http://localhost:8080/api/accounts/1190/projectInvitations"
+          },
+          "projectRequests": {
+            "href": "http://localhost:8080/api/accounts/1190/projectRequests"
+          },
+          "projectAccountPermissions": {
+            "href": "http://localhost:8080/api/accounts/1190/projectAccountPermissions"
+          }
+        }
+      }
+    ]
+  },
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/api/accounts/search/searchByEmail?email=bla"
+    }
+  }
+}
+```
+
+### Search by username![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/accounts/search/searchByUsername?username={username}`
+
+`GET`
+
+Response payload:
+```
+{
+  "_embedded": {
+    "accounts": [
+      {
+        "id": 1190,
+        "username": "test",
+        "email": "test.mailbox@gmail.com",
+        "credentials": {},
+        "createdTime": "2017-01-31T16:58:05.973",
+        "isConfirmed": false,
+        "isTemp": false,
+        "_links": {
+          "self": {
+            "href": "http://localhost:8080/api/accounts/1190"
+          },
+          "account": {
+            "href": "http://localhost:8080/api/accounts/1190"
+          },
+          "projects": {
+            "href": "http://localhost:8080/api/accounts/1190/projects"
+          },
+          "projectOwned": {
+            "href": "http://localhost:8080/api/accounts/1190/projectOwned"
+          },
+          "projectInvitations": {
+            "href": "http://localhost:8080/api/accounts/1190/projectInvitations"
+          },
+          "projectRequests": {
+            "href": "http://localhost:8080/api/accounts/1190/projectRequests"
+          },
+          "projectAccountPermissions": {
+            "href": "http://localhost:8080/api/accounts/1190/projectAccountPermissions"
+          }
+        }
+      }
+    ]
+  },
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/api/accounts/search/searchByEmail?email=bla"
+    }
+  }
+}
+```
+
 ### Create project ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/register/`
 `/api/{accountId}/createProject`
