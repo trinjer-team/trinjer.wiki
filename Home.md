@@ -120,7 +120,7 @@ Response payload:
 }
 ```
 
-### Join project ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Join project ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{accountId}/joinProject/{projectId}`
 
 `POST`
@@ -146,7 +146,7 @@ Response payload:
 }
 ```
 
-### Owned projects ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Owned projects ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/accounts/{accountId}/projectOwned`
 
 `GET`
@@ -203,7 +203,7 @@ Response payload:
 }
 ```
 
-### Project outbox invitations ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Project outbox invitations ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/projects/{projectId}/outboxInvitations`
 
 `GET`
@@ -258,7 +258,7 @@ Response payload:
 }
 ```
 
-### Project inbox invitations ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Project inbox invitations ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/projects/{projectId}/inboxInvitations`
 
 `GET`
@@ -313,7 +313,7 @@ Response payload:
 }
 ```
 
-### Project members ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Project members ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/projects/{projectId}/members`
 
 `GET`
@@ -368,7 +368,7 @@ Response payload:
 }
 ```
 
-### Project requests ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Project requests ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/accounts/{accountId}/projectRequests`
 
 `GET`
@@ -425,7 +425,7 @@ Response payload:
 }
 ```
 
-### Project invitations ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Project invitations ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/accounts/{accountId}/projectInvitations`
 
 `GET`
@@ -482,7 +482,7 @@ Response payload:
 }
 ```
 
-### Confirm project invitation ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Confirm project invitation ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{accountId}/confirmProjectInvitation/{projectId}`
 
 `POST`
@@ -508,7 +508,7 @@ Response payload:
 }
 ```
 
-### Confirm project request ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Confirm project request ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{ownerAccountId}/confirmProjectInboxInvitation/{projectId}/{applicantId}`
 
 `POST`
@@ -534,7 +534,7 @@ Response payload:
 }
 ```
 
-### Refuse project inbox invitation ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Refuse project inbox invitation ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{ownerAccountId}/refuseProjectInboxInvitation/{projectId}/{applicantId}`
 
 `POST`
@@ -560,7 +560,7 @@ Response payload:
 }
 ```
 
-### Refuse project invitation ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Refuse project invitation ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{accountId}/refuseProjectInvitation/{projectId}/`
 
 `POST`
@@ -586,7 +586,7 @@ Response payload:
 }
 ```
 
-### Kick from project ![hasn't checked](http://www.yappi.com/ubb/icons/icon4.gif)
+### Kick from project  ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{ownerId}/kickFromProject/{projectId}/{memberId}`
 
 `POST`
