@@ -104,7 +104,7 @@ Response payload:
   },
   "_links": {
     "self": {
-      "href": "http://localhost:8080/api/accounts/search/searchByEmail?email=bla"
+      "href": "http://localhost:8080/api/accounts/search/searchByEmail?email=test"
     }
   }
 }
@@ -122,8 +122,8 @@ Response payload:
     "accounts": [
       {
         "id": 1190,
-        "username": "test",
-        "email": "test.mailbox@gmail.com",
+        "username": "ajoshiblabla",
+        "email": "ajoshibla.mailbox@gmail.com",
         "credentials": {},
         "createdTime": "2017-01-31T16:58:05.973",
         "isConfirmed": false,
@@ -156,7 +156,7 @@ Response payload:
   },
   "_links": {
     "self": {
-      "href": "http://localhost:8080/api/accounts/search/searchByEmail?email=bla"
+      "href": "http://localhost:8080/api/accounts/search/searchByUsername?username=test"
     }
   }
 }
