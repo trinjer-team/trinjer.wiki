@@ -58,7 +58,7 @@ Response payload:
 }
 ```
 
-### Search by email![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+### Search by email ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/accounts/search/searchByEmail?email={email}`
 
 `GET`
@@ -110,7 +110,7 @@ Response payload:
 }
 ```
 
-### Search by username![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+### Search by username ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/accounts/search/searchByUsername?username={username}`
 
 `GET`
