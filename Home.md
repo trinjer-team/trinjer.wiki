@@ -760,7 +760,7 @@ Response payload:
 }
 ```
 
-### Create sprint ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+### Create sprint ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{memberId}/addChildMilestone/{projectId}/{parentMilestoneId}`
 
 `POST`
