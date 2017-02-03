@@ -716,52 +716,8 @@ Response payload:
 }
 ```
 
-### Create milestone ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
-`/api/{memberId}/createMilestone/{projectId}`
-
-`POST`
-
-Request header:
-`x-auth-token`
-
-Request payload:
-```
-{
-	"description": "parent",
-	"type": "MILESTONE",
-	"startDate": "2017-10-10",
-	"endDate": "2017-12-12"
-}
-```
-
-Response payload:
-```
-{
-  "id": 1231,
-  "description": "parent",
-  "startDate": "2017-10-10",
-  "endDate": "2017-12-12",
-  "project": {
-    "id": 1202,
-    "name": "testproject",
-    "isVisible": true,
-    "projectOwner": {
-      "id": 1110,
-      "username": "test",
-      "email": "test.mailbox@gmail.com",
-      "credentials": {},
-      "createdTime": "2017-01-17T16:45:19.711",
-      "isConfirmed": false,
-      "isTemp": false
-    }
-  },
-  "type": "MILESTONE",
-  "parentMilestone": null
-}
-```
-
 ### Create sprint ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
-`/api/{memberId}/addChildMilestone/{projectId}/{parentMilestoneId}`
+`/api/{memberId}/createSprint/{projectId}`
 
 `POST`
 
@@ -771,56 +727,32 @@ Request header:
 Request payload:
 ```
 {
-	"description": "child",
-	"type": "SPRINT",
-	"startDate": "2017-10-10",
-	"endDate": "2017-12-12"
+	"description": "desc",
+	"startDate": "2017-02-03",
+	"endDate": "2017-02-04"
 }
 ```
 
 Response payload:
 ```
 {
-  "id": 1250,
-  "description": "child",
-  "startDate": "2017-10-10",
-  "endDate": "2017-12-12",
+  "id": 51,
+  "description": "desc",
+  "startDate": "2017-02-03",
+  "endDate": "2017-02-04",
   "project": {
-    "id": 1202,
-    "name": "testproject",
+    "id": 20,
+    "name": "testProject",
     "isVisible": true,
     "projectOwner": {
-      "id": 1110,
-      "username": "test",
-      "email": "test.mailbox@gmail.com",
+      "id": 10,
+      "username": "ajoshi",
+      "email": "ajoshi@gmail.com",
       "credentials": {},
-      "createdTime": "2017-01-17T16:45:19.711",
+      "createdTime": "2017-02-03T21:16:15.358",
       "isConfirmed": false,
       "isTemp": false
     }
-  },
-  "type": "SPRINT",
-  "parentMilestone": {
-    "id": 1231,
-    "description": "parent",
-    "startDate": "2017-10-10",
-    "endDate": "2017-12-12",
-    "project": {
-      "id": 1202,
-      "name": "testproject",
-      "isVisible": true,
-      "projectOwner": {
-        "id": 1110,
-        "username": "test",
-        "email": "test.mailbox@gmail.com",
-        "credentials": {},
-        "createdTime": "2017-01-17T16:45:19.711",
-        "isConfirmed": false,
-        "isTemp": false
-      }
-    },
-    "type": "MILESTONE",
-    "parentMilestone": null
   }
 }
 ```
