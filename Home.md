@@ -27,7 +27,7 @@ Response payload:
 }
 ```
 
-### Update account username![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+### Update account username ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{accountId}/updateAccount/username`
 
 `PATCH`
@@ -52,7 +52,7 @@ Response payload:
 }
 ```
 
-### Update account email![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+### Update account email ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{accountId}/updateAccount/email`
 
 `PATCH`
@@ -77,7 +77,7 @@ Response payload:
 }
 ```
 
-### Update account password![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+### Update account password ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{accountId}/updateAccount/password`
 
 `PATCH`
