@@ -27,6 +27,81 @@ Response payload:
 }
 ```
 
+### Update account username![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/updateAccount/username`
+
+`PATCH`
+
+Request payload:
+```
+{
+	"username": "updated"
+}
+```
+
+Response payload:
+```
+{
+  "id": 10,
+  "username": "updated",
+  "email": "test.mailbox@gmail.com",
+  "credentials": {},
+  "createdTime": "2017-02-05T20:58:57.002",
+  "isConfirmed": false,
+  "isTemp": false
+}
+```
+
+### Update account email![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/updateAccount/email`
+
+`PATCH`
+
+Request payload:
+```
+{
+	"email": "updated"
+}
+```
+
+Response payload:
+```
+{
+  "id": 10,
+  "username": "updated",
+  "email": "email",
+  "credentials": {},
+  "createdTime": "2017-02-05T20:58:57.002",
+  "isConfirmed": false,
+  "isTemp": false
+}
+```
+
+### Update account password![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/updateAccount/password`
+
+`PATCH`
+
+Request payload:
+```
+{
+	"password": "123"
+}
+```
+
+Response payload:
+```
+{
+  "id": 10,
+  "username": "updated",
+  "email": "email",
+  "credentials": {},
+  "createdTime": "2017-02-05T20:58:57.002",
+  "isConfirmed": false,
+  "isTemp": false
+}
+```
+
 ### Authentication ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/register/`
 `/api/authenticate/`
