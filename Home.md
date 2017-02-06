@@ -237,8 +237,41 @@ Response payload:
 ```
 
 ### Create project ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
-`/api/register/`
 `/api/{accountId}/createProject`
+
+`POST`
+
+Request header:
+`x-auth-token`
+
+Request payload:
+```
+{
+	"name":"testProject",
+	"isVisible": true
+}
+```
+
+Response payload:
+```
+{
+  "id": 20,
+  "name": "testProject",
+  "isVisible": true,
+  "projectOwner": {
+    "id": 10,
+    "username": "testusername",
+    "email": "testemail",
+    "credentials": {},
+    "createdTime": "2017-01-31T13:07:51.573",
+    "isConfirmed": false,
+    "isTemp": false
+  }
+}
+```
+
+### Update project ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/updateProject/{projectId}`
 
 `POST`
 
