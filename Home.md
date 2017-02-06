@@ -304,6 +304,16 @@ Response payload:
 }
 ```
 
+### Delete project ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/deleteProject/{projectId}`
+
+`DELETE`
+
+Request header:
+`x-auth-token`
+
+Response status: 200 OK
+
 ### Invite to project by email ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{accountId}/inviteProjectEmail/{projectId}?email={inviteeEmail}`
 
