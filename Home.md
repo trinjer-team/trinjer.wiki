@@ -872,3 +872,243 @@ Response payload:
   }
 }
 ```
+
+### Create story to project ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/project/{projectId}/createStory`
+
+`POST`
+
+Request header:
+`x-auth-token`
+
+Request payload:
+```
+{
+	"summary": "3425",
+	"description": "123412",
+	"acceptanceCriteria": "213412",
+	"estimate": 234,
+	"priority": "BLOCKER",
+	"status": "TODO"
+}
+```
+
+Response payload:
+```
+{
+  "id": 51,
+  "description": "desc",
+  "startDate": "2017-02-03",
+  "endDate": "2017-02-04",
+  "project": {
+    "id": 20,
+    "name": "testProject",
+    "isVisible": true,
+    "projectOwner": {
+      "id": 10,
+      "username": "ajoshi",
+      "email": "ajoshi@gmail.com",
+      "credentials": {},
+      "createdTime": "2017-02-03T21:16:15.358",
+      "isConfirmed": false,
+      "isTemp": false
+    }
+  }
+}
+```
+
+### Create story to sprint ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/sprint/{sprintId}/createStory`
+
+`POST`
+
+Request header:
+`x-auth-token`
+
+Request payload:
+```
+{
+	"summary": "sprint",
+	"description": "sprint",
+	"acceptanceCriteria": "sprint",
+	"estimate": 234,
+	"priority": "BLOCKER",
+	"status": "TODO"
+}
+```
+
+Response payload:
+```
+{
+  "summary": "sprint",
+  "description": "sprint",
+  "priority": "BLOCKER",
+  "status": "TODO",
+  "id": 494,
+  "estimate": 234,
+  "acceptanceCriteria": "sprint",
+  "project": null,
+  "sprint": {
+    "id": 500,
+    "description": "parent",
+    "startDate": "2017-10-10",
+    "endDate": "2017-12-12",
+    "project": {
+      "id": 460,
+      "name": "testproject",
+      "isVisible": true,
+      "projectOwner": {
+        "id": 450,
+        "username": "ajoshi",
+        "email": "ajoshi",
+        "credentials": {},
+        "createdTime": "2017-02-09T18:41:14.023",
+        "isConfirmed": false,
+        "isTemp": false
+      }
+    }
+  }
+}
+```
+
+### Move story to project ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/project/{projectId}/moveStory/{storyId}`
+
+`PATCH`
+
+Request header:
+`x-auth-token`
+
+Response payload:
+```
+{
+  "summary": "sprint",
+  "description": "sprint",
+  "priority": "BLOCKER",
+  "status": "TODO",
+  "id": 495,
+  "estimate": 234,
+  "acceptanceCriteria": "sprint",
+  "project": {
+    "id": 460,
+    "name": "testproject",
+    "isVisible": true,
+    "projectOwner": {
+      "id": 450,
+      "username": "ajoshi",
+      "email": "ajoshi",
+      "credentials": {},
+      "createdTime": "2017-02-09T18:41:14.023",
+      "isConfirmed": false,
+      "isTemp": false
+    }
+  },
+  "sprint": null
+}
+```
+
+### Move story to sprint ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/sprint/{sprintId}/moveStory/{storyId}`
+
+`PATCH`
+
+Request header:
+`x-auth-token`
+
+Response payload:
+```
+{
+  "summary": "sprint",
+  "description": "sprint",
+  "priority": "BLOCKER",
+  "status": "TODO",
+  "id": 495,
+  "estimate": 234,
+  "acceptanceCriteria": "sprint",
+  "project": null,
+  "sprint": {
+    "id": 500,
+    "description": "parent",
+    "startDate": "2017-10-10",
+    "endDate": "2017-12-12",
+    "project": {
+      "id": 460,
+      "name": "testproject",
+      "isVisible": true,
+      "projectOwner": {
+        "id": 450,
+        "username": "ajoshi",
+        "email": "ajoshi",
+        "credentials": {},
+        "createdTime": "2017-02-09T18:41:14.023",
+        "isConfirmed": false,
+        "isTemp": false
+      }
+    }
+  }
+}
+```
+
+### Update story ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/updateStory/{storyId}`
+
+`PATCH`
+
+Request header:
+`x-auth-token`
+
+Request payload:
+```
+{
+	"summary": "updated",
+	"description": "sprint",
+	"acceptanceCriteria": "sprint",
+	"estimate": 234,
+	"priority": "BLOCKER",
+	"status": "TODO"
+}
+```
+
+Response payload:
+```
+{
+  "summary": "updated",
+  "description": "sprint",
+  "priority": "BLOCKER",
+  "status": "TODO",
+  "id": 495,
+  "estimate": 234,
+  "acceptanceCriteria": "sprint",
+  "project": null,
+  "sprint": {
+    "id": 500,
+    "description": "parent",
+    "startDate": "2017-10-10",
+    "endDate": "2017-12-12",
+    "project": {
+      "id": 460,
+      "name": "testproject",
+      "isVisible": true,
+      "projectOwner": {
+        "id": 450,
+        "username": "ajoshi",
+        "email": "ajoshi",
+        "credentials": {},
+        "createdTime": "2017-02-09T18:41:14.023",
+        "isConfirmed": false,
+        "isTemp": false
+      }
+    }
+  }
+}
+```
+
+### Delete story ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
+`/api/{accountId}/delete/{storyId}`
+
+`DELETE`
+
+Request header:
+`x-auth-token`
+
+Response status: 200 OK
