@@ -1104,7 +1104,7 @@ Response payload:
 ```
 
 ### Delete story ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
-`/api/{accountId}/delete/{storyId}`
+`/api/{accountId}/deleteStory/{storyId}`
 
 `DELETE`
 
