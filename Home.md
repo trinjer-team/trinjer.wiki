@@ -315,12 +315,21 @@ Request header:
 Response status: 200 OK
 
 ### Invite to project by email ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
-`/api/{accountId}/inviteProjectEmail/{projectId}?email={inviteeEmail}`
+`/api/{accountId}/inviteProjectEmail/{projectId}`
 
 `POST`
 
 Request header:
 `x-auth-token`
+
+Request payload:
+```
+{
+	"email": "inviteeEmail",
+	"permission": "MASTER",
+	"profile": "MANAGER"
+}
+```
 
 Response payload:
 ```
