@@ -815,6 +815,23 @@ Response payload:
 }
 ```
 
+### Update member permission profile
+'/{accountId}/project/{projectId}/updatePermissionProfile/{memberId}'
+
+`PATCH`
+
+Request header:
+`x-auth-token`
+
+Request payload:
+```
+{
+	"permission": "MASTER",
+	"profile": "MANAGER"
+}
+```
+Response status: 200 OK
+
 ### Kick from project  ![ok](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuyCTDnooMw83OGTs_ZQf6C5SlTaZmeEmUT65TyPj6JXot-O9l7w)
 `/api/{ownerId}/kickFromProject/{projectId}/{memberId}`
 
