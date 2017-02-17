@@ -816,7 +816,7 @@ Response payload:
 ```
 
 ### Update member permission profile
-'/{accountId}/project/{projectId}/updatePermissionProfile/{memberId}'
+`/{accountId}/project/{projectId}/updatePermissionProfile/{memberId}`
 
 `PATCH`
 
